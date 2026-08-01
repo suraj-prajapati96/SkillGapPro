@@ -356,7 +356,7 @@ Developed as a collaborative academic project by a team of developers.
 **Suraj Prajapati**
 
 - GitHub: https://github.com/suraj-prajapati96
-- LinkedIn: https://www.linkedin.com/in/your-linkedin-profile/
+- LinkedIn: https://www.linkedin.com/in/suraj-prajapati96
 
 ---
 
